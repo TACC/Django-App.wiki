@@ -1,6 +1,6 @@
 This page describes how to use a DjangoCMS plugin originally created for https://github.com/TACC/Core-CMS.
 
-> ℹ &thinsp; The `__PLUGIN_APP_NAME__` and `__PLUGIN_REPO_NAME__` come from the plugin repository.
+> ℹ &thinsp; The `__plugin_name__` and `__plugin_repo__` come from the plugin repository.
 
 # Add Dependency, Install, Migrate
 
@@ -9,21 +9,21 @@ This page describes how to use a DjangoCMS plugin originally created for https:/
     <details><summary>(use appropriate commit as needed)</summary>
 
     ```
-    ... -e https://github.com/TACC/Core-CMS-Plugin-__PLUGIN_REPO_NAME__.git@870ad79#egg=__PLUGIN_APP_NAME__
+    ... -e https://github.com/TACC/Core-CMS-Plugin-__plugin_repo__.git@870ad79#egg=__plugin_name__
     ```
   
     </details>
 
-2. Add `__PLUGIN_APP_NAME__` to your `INSTALLED_APPS` setting:
+2. Add `__plugin_name__` to your `INSTALLED_APPS` setting:
 
     ```
     INSTALLED_APPS = [
         ...
-        '__PLUGIN_APP_NAME__',
+        '__plugin_name__',
     ]
     ```
 
-3. Run `python manage.py migrate __PLUGIN_APP_NAME__` to create the plugin models.
+3. Run `python manage.py migrate __plugin_name__` to create the plugin models.
 
 # Plugin-Specific Steps
 
