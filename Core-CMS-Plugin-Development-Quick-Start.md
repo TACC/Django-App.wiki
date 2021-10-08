@@ -4,13 +4,13 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
 Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 
-# 1. Rename the `__PLUGIN_DIR__` Directory
+# 1. Rename the `__plugin_dir__` Directory
 
 The name should match the `name` value in `setup.py`'s `setup()`.
 
 # 2. Update `setup.py`'s `setup()` Arguments
 
-1. Update placeholder values and values inaccurate to your plugin, such as:
+1. Update placeholder values and values inaccurate to your plugin, specifically:
 
     - `name`
     - `description`
@@ -33,7 +33,7 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
 # 4. Update `MANIFEST.in` Dependency Versions
 
-- Change `__PLUGIN_DIR__` to the name of the directory that has your plugin's files.
+- Change `__plugin_name__` to the name of the directory that has your plugin's files.
 - Remove/Add entries to accurately define what must be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
 
 # 5. Confirm the `LICENSE` Used & the Copyright
