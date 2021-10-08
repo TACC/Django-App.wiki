@@ -1,5 +1,9 @@
 This page describes how to develop a DjangoCMS plugin for https://github.com/TACC/Core-CMS.
 
+# 0. Use This Repo Template
+
+Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+
 # 1. Rename the `__PLUGIN_DIR__` Directory
 
 The name should match the `name` value in `setup.py`'s `setup()`.
