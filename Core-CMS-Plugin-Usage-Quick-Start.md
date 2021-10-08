@@ -2,7 +2,7 @@ This page describes how to use a DjangoCMS plugin originally created for https:/
 
 > ℹ &thinsp; The `__PLUGIN_APP_NAME__` and `__PLUGIN_REPO_NAME__` come from the plugin repository.
 
-# Basic Steps
+# Add Dependency, Install, Migrate
 
 1. Add a reference to the plugin in your Django project's dependency list e.g., `requirements.txt`, `pyproject.toml`.
 
@@ -25,7 +25,7 @@ This page describes how to use a DjangoCMS plugin originally created for https:/
 
 3. Run `python manage.py migrate __PLUGIN_APP_NAME__` to create the plugin models.
 
-# More Steps
+# Plugin-Specific Steps
 
 Some plugins may require one or more extra steps, which should be called out in their repository Readme file.
 
@@ -45,7 +45,7 @@ Some plugins may require one or more extra steps, which should be called out in 
 
 </details>
 
-# Final Step
+# Test the Plugin
 
 5. Visit [http://your.project.url.host/](http://127.0.0.1:8000/ "The URL for your environment may be different than this.") and test the plugin.
 
