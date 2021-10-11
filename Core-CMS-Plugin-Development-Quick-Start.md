@@ -89,4 +89,4 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
 # 7. Document Your Plugin via the `README.md`
 
-Update the `README.md` (after "Quick Start" step 1) with any steps specific to your plugin.
+In the `README.md`, update everything _after "Quick Start" step 1_ to be specific to your plugin.
