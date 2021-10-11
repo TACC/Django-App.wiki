@@ -1,6 +1,6 @@
 This page describes how to use a DjangoCMS plugin originally created for https://github.com/TACC/Core-CMS.
 
-> ℹ &thinsp; The `__plugin_name__` and `__plugin_repo__` come from the plugin repository.
+> ℹ &thinsp; The `__plugin_name__` and `__Repo_Name__` come from the plugin repository.
 
 # Add Dependency, Install, Migrate
 
@@ -9,7 +9,7 @@ This page describes how to use a DjangoCMS plugin originally created for https:/
     <details><summary>(use appropriate commit as needed)</summary>
 
     ```
-    ... -e https://github.com/TACC/Core-CMS-Plugin-__plugin_repo__.git@870ad79#egg=__plugin_name__
+    ... -e https://github.com/TACC/Core-CMS-Plugin-__Repo_Name__.git@870ad79#egg=__plugin_name__
     ```
   
     </details>
