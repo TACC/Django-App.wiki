@@ -4,12 +4,16 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
 Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 
+<details>
+
 1. Match the repository naming pattern: `Core-CMS-Plugin-______`
 
     (where `______` matches the name "Plugin Name"; any spaces should be dashes)
 
 2. Describe the the repository using this template:
     > A DjangoCMS plugin (for TACC Core CMS) to ______.
+
+</details>
 
 # 1. Update the `README.md` Introduction
 
