@@ -28,9 +28,12 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
 1. Update placeholder values and values inaccurate to your plugin, specifically:
 
-    - `name`
-    - `description`
-    - `url`
+    - `name`\
+      _= `__plugin_name__`_
+    - `description`\
+      _= the repository description_
+    - `url`\
+      _= the repository URL_
     - `author`
     - `author_email`
 
