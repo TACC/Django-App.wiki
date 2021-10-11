@@ -8,7 +8,11 @@ Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-a
 
 1. Match the repository naming pattern: `Core-CMS-Plugin-______`
 
-    (where `______` matches the name "Plugin Name"; any spaces should be dashes)
+    <details><summary>Guidance</summary>
+
+    The <code>______</code> may match the "Plugin Name" if it has no spaces (like "Callout"), or the "Plugin Name" with dashes for spaces if the name has an adjective re-usable for other plugins (like "System Monitor" and "System Specs").
+
+    </details>
 
 2. Describe the the repository using this template:
     > A DjangoCMS plugin (for TACC Core CMS) to ______.
