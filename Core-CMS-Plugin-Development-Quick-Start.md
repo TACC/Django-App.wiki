@@ -55,7 +55,7 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 - Change `__plugin_name__` to the name of the directory that has your plugin's files.
 - Remove/Add entries to accurately define what must be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
 
-# 1. Confirm the `LICENSE` Used & the Copyright
+# 1. Confirm the `LICENSE` &amp; Copyright
 
 ℹ️ &nbsp; After more research, this step should be updated or removed.
 
