@@ -37,7 +37,9 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
 # 3. Update `setup.py`'s `setup()` Arguments
 
-1. Update placeholder values and values inaccurate to your plugin, specifically:
+1. Update placeholder values to be accurate to your plugin.
+
+    <details>
 
     - `name`\
       _= `__plugin_name__`_
@@ -47,6 +49,8 @@ The name should match the `name` value in `setup.py`'s `setup()`.
       _= the repository URL_
     - `author`
     - `author_email`
+
+    </details>
 
 2. Add any relevant `classifiers`. For options, https://pypi.org/classifiers/.
     - The `License :: OSI Approved :: …` must match the `LICENSE` used. For help, see #5.
