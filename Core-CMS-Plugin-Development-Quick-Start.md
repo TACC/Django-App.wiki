@@ -4,11 +4,27 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
 Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 
+# 1. Update the `README.md` Introduction
+
+Complete the `README.md`'s heading, description, and formatted names.
+
+<details>
+
+> __Django CMS Plugin (for TACC/Core-CMS): "Plugin Name"__
+> 
+> This plugin [does something].
+> 
+> - __`__plugin_name__`__: `taccsite_cms_example`
+> - __`__PluginName__`__: `TaccsiteExample`
+> - __"Plugin Name"__: "Example"
+
+</details>
+
 # 1. Rename the `__plugin_name__` Directory
 
 The name should match the `name` value in `setup.py`'s `setup()`.
 
-# 2. Update `setup.py`'s `setup()` Arguments
+# 1. Update `setup.py`'s `setup()` Arguments
 
 1. Update placeholder values and values inaccurate to your plugin, specifically:
 
@@ -21,7 +37,7 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 2. Add any relevant `classifiers`. For options, https://pypi.org/classifiers/.
     - The `License :: OSI Approved :: …` must match the `LICENSE` used. For help, see #5.
 
-# 3. Update `requirements.txt` Dependency Versions
+# 1. Update `requirements.txt` Dependency Versions
 
 - You may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) to set versions for common dependencies.
 - You may update version of `taccsite-cms` dependency to match https://github.com/TACC/Core-CMS.
@@ -31,12 +47,12 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
     </details>
 
-# 4. Update `MANIFEST.in` Dependency Versions
+# 1. Update `MANIFEST.in` Dependency Versions
 
 - Change `__plugin_name__` to the name of the directory that has your plugin's files.
 - Remove/Add entries to accurately define what must be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
 
-# 5. Confirm the `LICENSE` Used & the Copyright
+# 1. Confirm the `LICENSE` Used & the Copyright
 
 ℹ️ &nbsp; After more research, this step should be updated or removed.
 
@@ -49,6 +65,6 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
 </details>
 
-# 6. Develop & Document Your Plugin
+# 1. Document Your Plugin via the `README.md`
 
 Update the `README.md` (after "Quick Start" step 1) with any steps specific to your plugin.
