@@ -2,7 +2,7 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
 # 0. Use This Repo Template
 
-Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) but match description patterns, and tags.
+Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) but match TACC plugin repo name pattern, description pattern, and tags.
 
 <details>
 
