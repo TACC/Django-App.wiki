@@ -1,4 +1,4 @@
-# Example Using `djangocms-link`
+# Example Code to Extend `djangocms-link`
 
 These example codes extend the [`djangocms-link` plugin](https://github.com/django-cms/djangocms-link/tree/3.0.0/djangocms_link).
 
