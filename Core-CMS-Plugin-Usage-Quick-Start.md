@@ -1,6 +1,6 @@
 This page describes how to use a DjangoCMS plugin originally created for https://github.com/TACC/Core-CMS.
 
-> ℹ &thinsp; The `__plugin_name__` and `__Repo_Name__` come from the plugin repository.
+> ℹ &thinsp; The `__package_name__` and `__Repo_Name__` come from the plugin repository.
 
 # Add Dependency, Install, Migrate
 
@@ -9,21 +9,21 @@ This page describes how to use a DjangoCMS plugin originally created for https:/
     <details><summary>(use appropriate commit as needed)</summary>
 
     ```
-    ... -e https://github.com/TACC/Core-CMS-Plugin-__Repo_Name__.git@870ad79#egg=__plugin_name__
+    ... -e https://github.com/TACC/Core-CMS-Plugin-__Repo_Name__.git@870ad79#egg=__package_name__
     ```
   
     </details>
 
-2. Add `__plugin_name__` to your `INSTALLED_APPS` setting:
+2. Add `__package_name__` to your `INSTALLED_APPS` setting:
 
     ```
     INSTALLED_APPS = [
         ...
-        '__plugin_name__',
+        '__package_name__',
     ]
     ```
 
-3. Run `python manage.py migrate __plugin_name__` to create the plugin models.
+3. Run `python manage.py migrate __package_name__` to create the plugin models.
 
 # Plugin-Specific Steps
 
@@ -34,7 +34,7 @@ Some plugins may require one or more extra steps, which should be called out in 
 - Add a URLconf in your Django project's `urls.py` like this:
 
     ```
-        url(r'^sysmon/', include('\_\_PLUGIN_APP_NAME\_\_.urls')),
+        url(r'^url/', include('__package_name__.urls')),
     ```
 
 - Add a specific property and value to your Django project's settings:
