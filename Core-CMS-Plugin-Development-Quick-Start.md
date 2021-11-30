@@ -93,3 +93,7 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 # 7. Document Your Plugin via the `README.md`
 
 In the `README.md`, update everything _after "Quick Start" step 1_ to be specific to your plugin.
+
+# 8. Test Your Plugin & Request a Review
+
+You may use https://github.com/tacc-wbomar/django-cms-quickstart to test ([example](https://github.com/tacc-wbomar/django-cms-quickstart/pull/2/files)) and [request a review](https://github.com/tacc-wbomar/django-cms-quickstart/wiki/How-to-Request-App-Review) of your plugin.
