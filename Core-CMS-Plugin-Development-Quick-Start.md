@@ -96,4 +96,4 @@ In the `README.md`, update everything _after "Quick Start" step 1_ to be specifi
 
 # 8. Test Your Plugin & Request a Review
 
-You may use https://github.com/tacc-wbomar/django-cms-quickstart to test ([example](https://github.com/tacc-wbomar/django-cms-quickstart/pull/2/files)) and [request a review](https://github.com/tacc-wbomar/django-cms-quickstart/wiki/How-to-Request-App-Review) of your plugin.
+You may use https://github.com/tacc-wbomar/django-cms-quickstart to test ([example](https://github.com/tacc-wbomar/django-cms-quickstart/pull/2/files)) and [request a review](https://github.com/tacc-wbomar/django-cms-quickstart/wiki/How-to-Request-App-Review).
