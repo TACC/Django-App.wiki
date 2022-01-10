@@ -75,7 +75,7 @@ The name should match the `__package_name__` value (from `README.md`).
 
 # 5. Update `MANIFEST.in` Dependency Versions
 
-- Change `__plugin_name__` to the name of the directory that has your plugin's files.
+- Change `__package_name__` to the name of the directory that has your plugin's files.
 - Remove/Add entries to accurately define what must be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
 
 # 6. Confirm the `LICENSE` &amp; Copyright
