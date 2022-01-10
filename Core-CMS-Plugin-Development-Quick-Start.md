@@ -17,8 +17,11 @@ Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-a
 2. Describe the the repository using this template:
     > A DjangoCMS plugin (for TACC Core CMS) to ______.
 
-3. Use the same tags as this template repository:
+3. Use the same Topics (tags) as this template repository:
     > `django-cms-plugin` `tacc`
+
+3. Include the same features on the home page as this template repository:
+    > - [x] Releases
 
 </details>
 
@@ -32,15 +35,16 @@ Complete the `README.md`'s heading, description, and formatted names.
 > 
 > This plugin [does something].
 > 
-> - __`__plugin_name__`__: `taccsite_cms_example`
-> - __`__PluginName__`__: `TaccsiteExample`
-> - __"Plugin Name"__: "Example"
+> - __`__dist-name__`__: `djangocms-tacc-the-example`
+> - __`__package_name__`__: `djangocms_tacc_the_example`
+> - __`__ClassName__`__: `TaccsiteTheExample`
+> - __"Plugin Name"__: "The Example"
 
 </details>
 
 # 2. Rename the `__plugin_name__` Directory
 
-The name should match the `name` value in `setup.py`'s `setup()`.
+The name should match the `__package_name__` value (from `README.md`).
 
 # 3. Update `setup.py`'s `setup()` Arguments
 
@@ -48,12 +52,9 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
     <details>
 
-    - `name`\
-      _= `__plugin_name__`_
-    - `description`\
-      _= the repository description_
-    - `url`\
-      _= the repository URL_
+    - `name` = (`__dist-name__`)
+    - `description` = (the repository description)
+    - `url` = (the repository URL)
     - `author`
     - `author_email`
 
@@ -65,7 +66,7 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 # 4. Update `requirements.txt` Dependency Versions
 
 - You may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) to set versions for common dependencies.
-- You may update version of `taccsite-cms` dependency to match https://github.com/TACC/Core-CMS.
+- Plugins _should **not**_ have a `taccsite-cms` dependency; but, if it does, then the version should be one of https://github.com/TACC/Core-CMS.
     <details>
 
     This may come from https://github.com/TACC/Core-CMS/releases (minus the `v`) until a proper Python-based version exists.
