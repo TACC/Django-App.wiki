@@ -45,6 +45,17 @@ Complete the `README.md`'s heading, description, and formatted names.
 
 </details>
 
+For websites, add "Differences from Core" heading and list.
+
+<details>
+
+> ## Differences from Core
+>
+> - ...
+> - ...
+
+</details>
+
 # 2. Rename the `__package_name__` Directory
 
 The name should match the `__package_name__` value (from `README.md`).
