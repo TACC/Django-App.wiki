@@ -45,17 +45,6 @@ Complete the `README.md`'s heading, description, and formatted names.
 
 </details>
 
-For websites, add "Differences from Core" sub-heading and list.
-
-<details>
-
-> ## Differences from Core
->
-> - ...
-> - ...
-
-</details>
-
 # 2. Rename the `__package_name__` Directory
 
 The name should match the `__package_name__` value (from `README.md`).
@@ -111,6 +100,8 @@ _﹡ Get version from https://github.com/TACC/Core-CMS/releases (minus the `v`) 
 In the `README.md`, update everything _after "Quick Start" step 1_ to be specific to your app.
 
 ⚠️ Be sure to review, and use or edit or remove, any example content (so you do not confuse users).
+
+✓ For websites, under "Features", list any customizations your website makes to Core.
 
 # 8. Test Your App & Request a Review
 
