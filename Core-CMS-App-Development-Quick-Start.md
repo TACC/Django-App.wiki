@@ -75,7 +75,7 @@ The name should match the `__package_name__` value (from `README.md`).
     </details>
 
 2. Add any relevant `classifiers`. For options, https://pypi.org/classifiers/.
-    - The `License :: OSI Approved :: …` must match the `LICENSE` used. For help, see #5.
+    - The `License :: OSI Approved :: …` must match the `LICENSE` used. For help, see section 6.
 
 # 4. Update `requirements.txt` Dependency Versions
 
