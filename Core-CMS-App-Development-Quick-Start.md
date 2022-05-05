@@ -77,11 +77,16 @@ The name should match the `__package_name__` value (from `README.md`).
 
 # 4. Update `requirements.txt` Dependency Versions
 
-- You may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) to set versions for common dependencies.
-- Websites _**must**_ have a `taccsite-cms` dependency and be versioned appropriately.﹡
-- Plugins _should **not**_ have a `taccsite-cms` dependency; but, if it does, then version appropriately.﹡
+For websites:
 
-﹡ The version may from https://github.com/TACC/Core-CMS/releases (minus the `v`) until a proper Python-based version exists.
+- __do__ add a `taccsite-cms` dependency and version appropriately﹡
+
+For plugins:
+
+- for dependencies shared with Core, you may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) for versions
+- __avoid__ `taccsite-cms` dependency unless necessary; and, if so, then version appropriately﹡
+
+_﹡ The version may from https://github.com/TACC/Core-CMS/releases (minus the `v`) until a proper Python-based version exists._
 
 # 5. Update `MANIFEST.in` Dependency Versions
 
