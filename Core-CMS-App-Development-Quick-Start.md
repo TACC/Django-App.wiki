@@ -69,8 +69,6 @@ The name should match the `__package_name__` value (from `README.md`).
     - `name` = (`__dist-name__`)
     - `description` = (the repository description)
     - `url` = (the repository URL)
-    - `author`
-    - `author_email`
 
     </details>
 
