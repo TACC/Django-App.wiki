@@ -1,15 +1,15 @@
-This page describes how to use a DjangoCMS plugin originally created for https://github.com/TACC/Core-CMS.
+This page describes how to use a DjangoCMS app initially created for https://github.com/TACC/Core-CMS.
 
-> ℹ &thinsp; The `__package_name__` and `__Repo_Name__` come from the plugin repository.
+> ℹ &thinsp; The `__package_name__` and `__Repo_Name__` come from the app repository.
 
 # Add Dependency, Install, Migrate
 
-1. Add a reference to the plugin in your Django project's dependency list e.g., `requirements.txt`, `pyproject.toml`.
+1. Add the app in your Django project's dependency list e.g., `requirements.txt`, `pyproject.toml`.
 
     <details><summary>(use appropriate commit as needed)</summary>
 
     ```
-    ... -e https://github.com/TACC/Core-CMS-Plugin-__Repo_Name__.git@870ad79#egg=__package_name__
+    ... -e https://github.com/TACC/Core-CMS-__Repo_Name__.git@870ad79#egg=__package_name__
     ```
   
     </details>
@@ -23,11 +23,11 @@ This page describes how to use a DjangoCMS plugin originally created for https:/
     ]
     ```
 
-3. Run `python manage.py migrate __package_name__` to create the plugin models.
+3. Run `python manage.py migrate __package_name__` to create the app models.
 
-# Plugin-Specific Steps
+# App-Specific Steps
 
-Some plugins may require one or more extra steps, which should be called out in their repository Readme file.
+Some apps may require one or more extra steps, which should be called out in their repository Readme file.
 
 <details><summary>4. (Examples)</summary>
 
@@ -40,13 +40,13 @@ Some plugins may require one or more extra steps, which should be called out in 
 - Add a specific property and value to your Django project's settings:
 
     ```
-    __PLUGIN_NAME_SOME_PROP__ = 'specific_value'
+    __APP_NAME_SOME_PROP__ = 'specific_value'
     ```
 
 </details>
 
-# Test the Plugin
+# Test the App
 
-5. Visit [http://your.project.url.host/](http://127.0.0.1:8000/ "The URL for your environment may be different than this.") and test the plugin.
+5. Visit [http://your.project.url.host/](http://127.0.0.1:8000/ "The URL for your environment may be different than this.") and test the app.
 
-The plugin repository Readme file should describe how to test or use the plugin.
+The app repository Readme file should describe how to test or use the app.
