@@ -1,24 +1,27 @@
-This page describes how to develop a DjangoCMS plugin for https://github.com/TACC/Core-CMS.
+This page describes how to develop a DjangoCMS app (website or plugin) for https://github.com/TACC/Core-CMS.
 
 # 0. Use This Repo Template
 
-Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) but match TACC plugin repo name pattern, description pattern, and tags.
+Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) but match TACC app repo name pattern, description pattern, and tags.
 
 <details>
 
-1. Match the repository naming pattern: `Core-CMS-Plugin-______`
+1. Match the repository naming pattern: `Core-CMS-______` (for websites) or `Core-CMS-Plugin-______` (for plugins)
 
     <details><summary>Guidance</summary>
 
-    The <code>______</code> may match the "Plugin Name" if it has no spaces (like "Callout"), or the "Plugin Name" with dashes for spaces if the name has an adjective re-usable for other plugins (like "System Monitor" and "System Specs").
+    For websites, the <code>______</code> should match the "App Name" if it has no spaces (e.g. "Frontera", "UTRC", "A2CPS"). Do not replace spaces with dashes (dashes would undesirably allow parts of the website the name to be interpreted as a hierarchy).
+
+    For plugins, the <code>______</code> may match the "App Name" if it has no spaces (e.g. "Callout"), or the "App Name" with dashes for spaces if the name has an adjective re-usable for other plugins (e.g. "System Monitor", "System Specs").
 
     </details>
 
 2. Describe the the repository using this template:
-    > A DjangoCMS plugin (for TACC Core CMS) to ______.
+    > For websites, A DjangoCMS plugin (for TACC Core CMS) to ______.\
+    > For plugins, A DjangoCMS plugin (for TACC Core CMS) to ______.
 
-3. Use the same Topics (tags) as this template repository:
-    > `django-cms-plugin` `tacc`
+3. Use relevant Topics (tags) from this template repository:
+    > `tacc`, `django-cms`, (if a website) `website` , (if a plugin) `plugin` 
 
 3. Include the same features on the home page as this template repository:
     > - [x] Releases
@@ -31,24 +34,24 @@ Complete the `README.md`'s heading, description, and formatted names.
 
 <details>
 
-> __Django CMS Plugin (for TACC/Core-CMS): "Plugin Name"__
+> __Django CMS [Website|Plugin] (for TACC/Core-CMS): "App Name"__
 > 
-> This plugin [does something].
+> This [website|plugin] [provides something].
 > 
 > - __`__dist-name__`__: `djangocms-tacc-the-example`
 > - __`__package_name__`__: `djangocms_tacc_the_example`
 > - __`__ClassName__`__: `TaccsiteTheExample`
-> - __"Plugin Name"__: "The Example"
+> - __"App Name"__: "The Example"
 
 </details>
 
-# 2. Rename the `__plugin_name__` Directory
+# 2. Rename the `__app_name__` Directory
 
 The name should match the `__package_name__` value (from `README.md`).
 
 # 3. Update `setup.py`'s `setup()` Arguments
 
-1. Update placeholder values to be accurate to your plugin.
+1. Update placeholder values to be accurate to your website/plugin.
 
     <details>
 
@@ -66,16 +69,14 @@ The name should match the `__package_name__` value (from `README.md`).
 # 4. Update `requirements.txt` Dependency Versions
 
 - You may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) to set versions for common dependencies.
-- Plugins _should **not**_ have a `taccsite-cms` dependency; but, if it does, then the version should be one of https://github.com/TACC/Core-CMS.
-    <details>
+- Websites _**must**_ have a `taccsite-cms` dependency and be versioned appropriately.﹡
+- Plugins _should **not**_ have a `taccsite-cms` dependency; but, if it does, then version appropriately.﹡
 
-    This may come from https://github.com/TACC/Core-CMS/releases (minus the `v`) until a proper Python-based version exists.
-
-    </details>
+﹡ The version may from https://github.com/TACC/Core-CMS/releases (minus the `v`) until a proper Python-based version exists.
 
 # 5. Update `MANIFEST.in` Dependency Versions
 
-- Change `__package_name__` to the name of the directory that has your plugin's files.
+- Change `__package_name__` to the name of the directory that has your app's files.
 - Remove/Add entries to accurately define what must be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
 
 # 6. Confirm the `LICENSE` &amp; Copyright
@@ -91,10 +92,10 @@ The name should match the `__package_name__` value (from `README.md`).
 
 </details>
 
-# 7. Document Your Plugin via the `README.md`
+# 7. Document Your App via the `README.md`
 
-In the `README.md`, update everything _after "Quick Start" step 1_ to be specific to your plugin.
+In the `README.md`, update everything _after "Quick Start" step 1_ to be specific to your app.
 
-# 8. Test Your Plugin & Request a Review
+# 8. Test Your App & Request a Review
 
 You may use https://github.com/tacc-wbomar/django-cms-quickstart to test ([example](https://github.com/tacc-wbomar/django-cms-quickstart/pull/2/files)) and [request a review](https://github.com/tacc-wbomar/django-cms-quickstart/wiki/How-to-Request-App-Review).
