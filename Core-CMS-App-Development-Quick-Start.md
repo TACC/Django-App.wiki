@@ -17,8 +17,8 @@ Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-a
     </details>
 
 2. Describe the the repository using this template:
-    > For websites, A DjangoCMS plugin (for TACC Core CMS) to ______.\
-    > For plugins, A DjangoCMS plugin (for TACC Core CMS) to ______.
+    > For websites, "The website for ______".\
+    > For plugins, "A DjangoCMS plugin (for TACC Core CMS) to ______".
 
 3. Use relevant Topics (tags) from this template repository:
     > `tacc`, `django-cms`, (if a website) `website` , (if a plugin) `plugin` 
