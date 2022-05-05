@@ -86,7 +86,7 @@ For plugins:
 - for dependencies shared with Core, you may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) for versions
 - __avoid__ `taccsite-cms` dependency unless necessary; and, if so, then version appropriately﹡
 
-_﹡ The version may from https://github.com/TACC/Core-CMS/releases (minus the `v`) until proper Python-based version exists._
+_﹡ Get version from https://github.com/TACC/Core-CMS/releases (minus the `v`) until proper Python-based version exists._
 
 # 5. Update `MANIFEST.in` Dependency Versions
 
