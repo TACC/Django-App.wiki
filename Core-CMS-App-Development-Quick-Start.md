@@ -34,7 +34,7 @@ Complete the `README.md`'s heading, description, and formatted names.
 
 <details>
 
-> __Django CMS [Website|Plugin] (for TACC/Core-CMS): "App Name"__
+> # Django CMS [Website|Plugin] (for TACC/Core-CMS): "App Name"
 > 
 > This [website|plugin] [provides something].
 > 
@@ -45,7 +45,7 @@ Complete the `README.md`'s heading, description, and formatted names.
 
 </details>
 
-For websites, add "Differences from Core" heading and list.
+For websites, add "Differences from Core" sub-heading and list.
 
 <details>
 
