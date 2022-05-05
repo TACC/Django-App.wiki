@@ -110,6 +110,8 @@ _﹡ Get version from https://github.com/TACC/Core-CMS/releases (minus the `v`) 
 
 In the `README.md`, update everything _after "Quick Start" step 1_ to be specific to your app.
 
+⚠️ Be sure to review, and use or edit or remove, any example content (so you do not confuse users).
+
 # 8. Test Your App & Request a Review
 
 You may use https://github.com/tacc-wbomar/django-cms-quickstart to test ([example](https://github.com/tacc-wbomar/django-cms-quickstart/pull/2/files)) and [request a review](https://github.com/tacc-wbomar/django-cms-quickstart/wiki/How-to-Request-App-Review).
