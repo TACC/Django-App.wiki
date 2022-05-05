@@ -79,7 +79,7 @@ The name should match the `__package_name__` value (from `README.md`).
 
 For websites:
 
-- __do__ add a `taccsite-cms` dependency and version appropriately﹡
+- __do__ add `taccsite-cms` dependency and version appropriately﹡
 
 For plugins:
 
