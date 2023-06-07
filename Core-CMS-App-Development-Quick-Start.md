@@ -82,7 +82,14 @@ _﹡ Get version from https://github.com/TACC/Core-CMS/releases (minus the `v`) 
 - Change `__package_name__` to the name of the directory that has your app's files.
 - Remove/Add entries to accurately define what must be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
 
-# 6. Confirm the `LICENSE` &amp; Copyright
+# 6. Update `apps.py` Names
+
+Change the following names to the correct name based on your project's `README.md`:
+- `__package_name__`
+- `__ClassName__`
+- `App Name`
+
+# 7. Confirm the `LICENSE` &amp; Copyright
 
 ℹ️ &nbsp; After more research, this step should be updated or removed.
 
@@ -95,7 +102,7 @@ _﹡ Get version from https://github.com/TACC/Core-CMS/releases (minus the `v`) 
 
 </details>
 
-# 7. Document Your App via the `README.md`
+# 8. Document Your App via the `README.md`
 
 In the `README.md`, update everything _after "Quick Start" step 1_ to be specific to your app.
 
@@ -103,6 +110,6 @@ In the `README.md`, update everything _after "Quick Start" step 1_ to be specifi
 
 ✓ For websites, under "Features", list any customizations your website makes to Core.
 
-# 8. Test Your App & Request a Review
+# 9. Test Your App & Request a Review
 
 You may use https://github.com/tacc-wbomar/django-cms-quickstart to test ([example](https://github.com/tacc-wbomar/django-cms-quickstart/pull/2/files)) and [request a review](https://github.com/tacc-wbomar/django-cms-quickstart/wiki/How-to-Request-App-Review).
