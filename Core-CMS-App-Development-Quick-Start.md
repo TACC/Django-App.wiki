@@ -72,7 +72,7 @@ For websites:
 
 For plugins:
 
-- for dependencies shared with Core, you may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) for versions
+- for dependencies shared with Core, you may reference [TACC/Core-CMS:`pyproject.toml`](https://github.com/TACC/Core-CMS/blob/main/pyproject.toml) for versions
 - __avoid__ `taccsite-cms` dependency unless necessary; and, if so, then version appropriately﹡
 
 _﹡ Get version from https://github.com/TACC/Core-CMS/releases (minus the `v`) until proper Python-based version exists._
