@@ -1,6 +1,6 @@
 This page describes how to use a DjangoCMS app:
 - created for https://github.com/TACC/Core-CMS (large proprietary project)
-- testable via https://github.com/tacc-wbomar/django-cms-quickstart (small community project)
+- testable via https://github.com/wesleyboar/django-cms-quickstart (small community project)
 
 > **Note**
 > The `__package_name__` and `__Repo_Name__` come from the repository of the app being installed.
