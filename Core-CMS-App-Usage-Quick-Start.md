@@ -1,6 +1,9 @@
-This page describes how to use a DjangoCMS app initially created for https://github.com/TACC/Core-CMS.
+This page describes how to use a DjangoCMS app:
+- created for https://github.com/TACC/Core-CMS (large proprietary project)
+- testable via https://github.com/tacc-wbomar/django-cms-quickstart (small community project)
 
-> ℹ &thinsp; The `__package_name__` and `__Repo_Name__` come from the app repository.
+> **Note**
+> The `__package_name__` and `__Repo_Name__` come from the repository of the app being installed.
 
 # Add Dependency, Install, Migrate
 
