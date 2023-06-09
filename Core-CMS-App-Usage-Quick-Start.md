@@ -23,7 +23,9 @@ This page describes how to use a DjangoCMS app initially created for https://git
     ]
     ```
 
-3. Run `python manage.py migrate __package_name__` to create the app models.
+3. Run `python manage.py migrate __package_name__` to create the app models.\*
+
+<sup>\* Not all applications have migrations. If the one you install has none, an error will say so.</sup>
 
 # App-Specific Steps
 
