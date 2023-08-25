@@ -32,7 +32,7 @@ This page describes how to use a DjangoCMS app:
 
 # App-Specific Steps
 
-Some apps may require one or more extra steps, which should be called out in their repository Readme file.
+Some apps may require one or more extra steps, which would be part of their repository Readme file.
 
 <details><summary>4. (Examples)</summary>
 
