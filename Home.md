@@ -2,12 +2,7 @@ This is a repository template for a Django app for TACC software.
 
 _See the sidebar for available documents._
 
-
-<details><summary>
-
-# Origin
-
-</summary>
+<details><summary>Background Information</summary>
 
 Initial use of this template was to create Django CMS plugins for [TACC/Core-CMS](https://github.com/TACC/Core-CMS) and potentially serve as guide for creating a Python-based customization of [TACC/Core-CMS](https://github.com/TACC/Core-CMS).*
 
