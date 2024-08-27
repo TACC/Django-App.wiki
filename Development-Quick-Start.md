@@ -1,8 +1,12 @@
-This page describes how to develop a DjangoCMS app:
+This page describes how to develop a DjangoCMS app.
+
+<details>
 
 - applicable to any Django project
 - originally intended for https://github.com/TACC/Core-CMS (large proprietary project)
 - testable via https://github.com/wesleyboar/django-cms-quickstart (small community project)
+
+</details>
 
 # 0. Use This Repo Template
 
