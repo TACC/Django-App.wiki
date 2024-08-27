@@ -122,7 +122,8 @@ Change the following names to the correct name based on your project's `README.m
 
 # 7. Confirm the `LICENSE` &amp; Copyright
 
-ℹ️ &nbsp; After more research, this step should be updated or removed.
+> [!NOTE]
+> After more research, this step should be updated or removed.
 
 <details><summary>Resources</summary>
 
@@ -137,9 +138,11 @@ Change the following names to the correct name based on your project's `README.m
 
 In the `README.md`, update everything _after "Quick Start" step 1_ to be specific to your app.
 
-⚠️ Be sure to review, and use or edit or remove, any example content (so you do not confuse users).
+> [!WARNING]
+> Be sure to review, and use or edit or remove, any example content (so you do not confuse users).
 
-✓ For websites, under "Features", list any customizations your website makes to Core.
+> [!TIP]
+> For websites, under "Features", list any customizations your website makes to Core.
 
 # 9. Test Your App & Request a Review
 
