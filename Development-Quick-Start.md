@@ -1,10 +1,14 @@
-This page describes how to develop a DjangoCMS app (website or plugin) for https://github.com/TACC/Core-CMS.
+This page describes how to develop a DjangoCMS app:
+
+- applicable to any Django project
+- originally intended for https://github.com/TACC/Core-CMS (large proprietary project)
+- testable via https://github.com/wesleyboar/django-cms-quickstart (small community project)
 
 # 0. Use This Repo Template
 
-Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) but match TACC app repo name pattern, description pattern, and tags.
+Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 
-<details>
+<details><summary>Details (for a <strong>TACC/Core-CMS</strong> Django app)</summary>
 
 1. Match the repository naming pattern: `Core-CMS-______` (for websites) or `Core-CMS-Plugin-______` (for plugins)
 
@@ -32,7 +36,8 @@ Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-a
 
 Complete the `README.md`'s heading, description, and formatted names.
 
-<details>
+
+<details><summary>Details (for a <strong>TACC/Core-CMS</strong> Django app)</summary>
 
 > # Django CMS [Website|Plugin] (for TACC/Core-CMS): "App Name"
 > 
@@ -41,6 +46,18 @@ Complete the `README.md`'s heading, description, and formatted names.
 > - __`__dist-name__`__: `djangocms-tacc-the-example`
 > - __`__package_name__`__: `djangocms_tacc_the_example`
 > - __`__ClassName__`__: `TaccsiteTheExample`
+> - __"App Name"__: "The Example"
+
+</details>
+<details><summary>Details (for <strong>any</strong> Django app)</summary>
+
+> # Django (optional_scope_of_project): "App Name"
+> 
+> This [app|website|plugin] [provides something].
+> 
+> - __`__dist-name__`__: `django-tacc-the-example`
+> - __`__package_name__`__: `django_tacc_the_example`
+> - __`__ClassName__`__: `TheExample`
 > - __"App Name"__: "The Example"
 
 </details>
@@ -53,18 +70,17 @@ The name should match the `__package_name__` value (from `README.md`).
 
 1. Update placeholder values to be accurate to your website/plugin.
 
-    <details>
-
     - `name` = (`__dist-name__`)
     - `description` = (the repository description)
     - `url` = (the repository URL)
 
-    </details>
-
 2. Add any relevant `classifiers`. For options, https://pypi.org/classifiers/.
+
     - The `License :: OSI Approved :: …` must match the `LICENSE` used. For help, see section 6.
 
 # 4. Update `requirements.txt` Dependency Versions
+
+<details><summary>Details (for a <strong>TACC/Core-CMS</strong> Django app)</summary>
 
 For websites:
 
@@ -76,6 +92,21 @@ For plugins:
 - __avoid__ `taccsite-cms` dependency unless necessary; and, if so, then version appropriately﹡
 
 _﹡ Get version from https://github.com/TACC/Core-CMS/releases (minus the `v`) until proper Python-based version exists._
+
+</details>
+
+<details><summary>Details (for <strong>any</strong> Django app)</summary>
+
+For websites:
+
+- __do__ add any CMS dependency e.g. `django-cms` and version﹡
+
+For plugins:
+
+- for dependencies shared with another project, you can reference that project's `pyproject.toml` for versions
+- __avoid__ excess dependencies
+
+</details>
 
 # 5. Update `MANIFEST.in` Dependency Versions
 
