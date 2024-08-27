@@ -1,5 +1,7 @@
 This page describes how to use a DjangoCMS app:
-- created for https://github.com/TACC/Core-CMS (large proprietary project)
+
+- applicable to any Django project
+- originally intended for https://github.com/TACC/Core-CMS (large proprietary project)
 - testable via https://github.com/wesleyboar/django-cms-quickstart (small community project)
 
 > **Note**
