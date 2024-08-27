@@ -29,7 +29,7 @@ Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-a
     > For plugins, "A DjangoCMS plugin (for TACC/Core-CMS) to ______".
 
 3. Use relevant Topics (tags) from this template repository:
-    > `tacc`, `django-cms`, (if a website) `website` , (if a plugin) `django-cms-plugin` 
+    > `tacc`, `django`, `django-cms`, (if a website) `website` , (if a plugin) `django-cms-plugin` 
 
 3. Include the same features on the home page as this template repository:
     > - [x] Releases
