@@ -1,0 +1,1 @@
+Moved to https://github.com/TACC/Django-App/wiki/Usage-Quick-Start.
