@@ -1,1 +1,1 @@
-Moved to https://github.com/TACC/Django-App/wiki/Usage-Quick-Start.
+Moved to [[Wiki: Usage Quick Start](https://github.com/TACC/Django-App/wiki/Usage-Quick-Start)](https://github.com/TACC/Django-App/wiki/Usage-Quick-Start).
